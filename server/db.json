@@ -1,0 +1,97 @@
+{
+  "journals": [
+    {
+      "id": 1766272951247,
+      "text": "Nenu ivala chala santoshanga unnanu.",
+      "date": "2025-12-20T23:22:31.186Z",
+      "mood": "neutral"
+    },
+    {
+      "id": 1766270532088,
+      "text": "I'm very happy today.",
+      "date": "2025-12-20T22:42:12.033Z",
+      "mood": "neutral"
+    },
+    {
+      "id": 1766270491057,
+      "text": "Today. Today I'm at my doctor. I'm feeling very healthy.",
+      "date": "2025-12-20T22:41:31.010Z",
+      "mood": "neutral"
+    }
+  ],
+  "reminders": [
+    {
+      "title": "akwhdfos",
+      "time": 1766740500000,
+      "type": "routine",
+      "id": 1766218529300,
+      "status": "completed"
+    },
+    {
+      "title": "iaHSCOIhas",
+      "time": 1766823300000,
+      "type": "routine",
+      "id": 1766218555707
+    },
+    {
+      "title": "dlfj",
+      "time": 1766218620000,
+      "type": "routine",
+      "id": 1766218620486
+    },
+    {
+      "title": "propose to my love",
+      "time": 1766218920000,
+      "type": "routine",
+      "id": 1766218874017
+    },
+    {
+      "title": "take a tablet",
+      "time": 1766250240000,
+      "type": "routine",
+      "id": 1766250247213,
+      "status": "pending"
+    }
+  ],
+  "emergencyContacts": [],
+  "caregivers": [
+    {
+      "name": "pooz",
+      "role": "friend",
+      "phone": "6301026976",
+      "id": 1766219080721
+    },
+    {
+      "name": "nandhini",
+      "role": "frinedb",
+      "phone": "6783094532",
+      "id": 1766219217699
+    }
+  ],
+  "settings": {
+    "profile": {
+      "fullName": "Martha Miller",
+      "nickname": "Martha",
+      "emergencyContact": "",
+      "language": "English (US)",
+      "dialect": "None",
+      "emergencyContacts": [
+        {
+          "name": "ramu",
+          "phone": "9983765428"
+        },
+        {
+          "name": "sita",
+          "phone": "85756537485"
+        }
+      ]
+    },
+    "cognitive": {
+      "fallDetection": true,
+      "wandering": true,
+      "distressVoice": true,
+      "missedMedication": true,
+      "morningWakeUp": true
+    }
+  }
+}
